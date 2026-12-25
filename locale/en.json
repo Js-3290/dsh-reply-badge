@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reply and permission reminders",
+    "description": "Sends a system notification when a reply completes or whenever a new permission request needs your decision; completion notifications show the reply excerpt (with an ellipsis when too long), and the per-session unread and pending count appears on the app icon. Uses only browser notifications, the Badging API, and a Cookie setting; no model prompts, tools, or session-log events.",
+    "detail": "docs/DETAIL.md"
+  }
+}
